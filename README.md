@@ -1,4 +1,4 @@
-# Project #2 — Replace with your fictional business name
+# Project #2 — Luminous Cafe Shop
 
 This repository contains a fictional student demonstration, not an operating business.
 
@@ -16,7 +16,7 @@ TODO: Add your GitHub Pages site address after publishing.
 
 ## Assets and credits
 The two SVG illustrations and `assets/form-demo.js` were supplied with the course materials.
-TODO: Identify any additional permitted sources you actually use.
+I only used course supplied assets.
 
 ## Demo form limitation
 The form uses a supplied helper to prevent submission. It validates locally, but does
