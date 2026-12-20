@@ -4,10 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Contact | Luminous Cafe Stop</title>
+  <link rel="stylesheet" href="styles.css">
   <script src="assets/form-demo.js" defer></script>
 </head>
 <body>
-  <a href="#main-content">Skip to main content</a>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
   <header>
     <p>Luminous Cafe Stop</p>
     <h1> Phone: 555-014-8290(fictional)
@@ -25,18 +26,49 @@
     </ul>
   </nav>
   <main id="main-content">
-    <section>
-      <h2>Fictional cafe contact</h2>
-     <table>
-       <caption> Fictional cafe stop</caption>
-    <thead>
-      <tr>
-        <th scope="Monday - Friday 7:00am - 6:00pm"> Column 1</th>
-      </tr>
-    </thead>
-    
-      </table>
-      
+    <section aria-labelledby="hours-heading">
+      <h2 id="hours-heading">Hours of operation</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>Fictional cafe hours</caption>
+          <thead>
+            <tr>
+              <th scope="col">Day</th>
+              <th scope="col">Hours</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Monday</th>
+              <td>7:00 a.m. - 6:00 p.m.</td>
+            </tr>
+            <tr>
+              <th scope="row">Tuesday</th>
+              <td>7:00 a.m. - 6:00 p.m.</td>
+            </tr>
+            <tr>
+              <th scope="row">Wednesday</th>
+              <td>7:00 a.m. - 6:00 p.m.</td>
+            </tr>
+            <tr>
+              <th scope="row">Thursday</th>
+              <td>7:00 a.m. - 6:00 p.m.</td>
+            </tr>
+            <tr>
+              <th scope="row">Friday</th>
+              <td>7:00 a.m. - 6:00 p.m.</td>
+            </tr>
+            <tr>
+              <th scope="row">Saturday</th>
+              <td>8:00 a.m. - 4:00 p.m.</td>
+            </tr>
+            <tr>
+              <th scope="row">Sunday</th>
+              <td>Closed</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
     </section>
     <section aria-labelledby="contact-title">
       <h2 id="contact-title">Practice a customer inquiry</h2>

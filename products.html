@@ -4,37 +4,107 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Products | Luminous Café stop</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <a href="#main-content">Skip to main content</a>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
   <header>
-    <p>Luminous Cafe Stop</p>
-    <h1> Drinks, pastries, and study bundles.</h1>
+    <p class="site-name">Luminous Cafe Stop</p>
+    <h1>Drinks, pastries, and study bundles</h1>
   </header>
-  <!-- TODO: Replace each # below with the correct relative HTML filename. -->
   <nav aria-label="Main navigation">
     <ul>
       <li><a href="index.html">Home</a></li>
-      <li><a href="products.html">Products</a></li>
+      <li><a href="products.html" aria-current="page">Products</a></li>
       <li><a href="about.html">About</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
   </nav>
   <main id="main-content">
-    <!-- TODO: Add at least four named products or services with meaningful
-         details. Label sample prices as fictional. Use clear headings and
-         lists or other suitable semantic HTML. Do not build a real checkout. -->
-    <section>
-      <h2>+---------------------------------------------------------+
-          | [Header]  Lumiius Cafe stop
-          |
-          | [NAV]     Home  | Products |
-          About  |.  [Contact]         |
-      </h2>
-      <p> students commuters, and local neighbors can choose from 4 to 5 straightforward quick drip coffee, espresso, drinks for morning, routine, routines, hot, or and Matcha blends for a lighter pick me up. It also includes boxed coffee gun bundles sessions or small meetings. Use the comparison table and category filter below to narrow down what fits your stop and try the simple price estimator to preview, rough fictional totals. </p>
+    <section aria-labelledby="menu-heading">
+      <h2 id="menu-heading">Fictional menu</h2>
+      <p>Choose a category to narrow the menu, or use the estimator below to preview a rough fictional total.</p>
+
+      <div class="filter-control">
+        <label for="category-filter">Filter by category</label>
+        <select id="category-filter">
+          <option value="all">All categories</option>
+          <option value="coffee">Coffee</option>
+          <option value="tea">Tea</option>
+          <option value="food">Pastries</option>
+          <option value="bundle">Bundles</option>
+        </select>
+      </div>
+
+      <div class="table-wrap">
+        <table id="product-table">
+          <caption>Fictional café products and sample prices</caption>
+          <thead>
+            <tr>
+              <th scope="col">Product</th>
+              <th scope="col">Category</th>
+              <th scope="col">Description</th>
+              <th scope="col">Sample price</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr data-category="coffee">
+              <th scope="row">Morning Drip</th>
+              <td>Coffee</td>
+              <td>A freshly brewed, straightforward house coffee.</td>
+              <td>$2.75</td>
+            </tr>
+            <tr data-category="coffee">
+              <th scope="row">Study Espresso</th>
+              <td>Coffee</td>
+              <td>A small, strong espresso with a smooth finish.</td>
+              <td>$3.25</td>
+            </tr>
+            <tr data-category="tea">
+              <th scope="row">Green Matcha</th>
+              <td>Tea</td>
+              <td>A lightly sweet matcha drink with milk options.</td>
+              <td>$4.50</td>
+            </tr>
+            <tr data-category="food">
+              <th scope="row">Morning Pastry</th>
+              <td>Pastries</td>
+              <td>A baked fruit turnover paired with a coffee break.</td>
+              <td>$3.75</td>
+            </tr>
+            <tr data-category="bundle">
+              <th scope="row">Study Break Bundle</th>
+              <td>Bundles</td>
+              <td>Four coffees and four pastries for a small study group.</td>
+              <td>$22.00</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
     </section>
-    <!-- Later: add space fdent-written JavaScript features
-         after the JavaScript lessons. Do not count the supplied form helper. -->
+
+    <section aria-labelledby="estimator-heading">
+      <h2 id="estimator-heading">Fictional price estimator</h2>
+      <form id="price-estimator">
+        <p>
+          <label for="product-choice">Product</label>
+          <select id="product-choice" name="product">
+            <option value="2.75">Morning Drip - $2.75</option>
+            <option value="3.25">Study Espresso - $3.25</option>
+            <option value="4.50">Green Matcha - $4.50</option>
+            <option value="3.75">Morning Pastry - $3.75</option>
+            <option value="22.00">Study Break Bundle - $22.00</option>
+          </select>
+        </p>
+        <p>
+          <label for="quantity">Quantity</label>
+          <input id="quantity" name="quantity" type="number" min="1" max="20" value="1">
+        </p>
+        <button type="submit">Estimate total</button>
+      </form>
+      <p id="estimate-result" role="status" aria-live="polite">Estimated total: $0.00</p>
+    </section>
   </main>
   <footer><p>Fictional student demonstration. No orders or messages are processed.</p></footer>
 </body>
